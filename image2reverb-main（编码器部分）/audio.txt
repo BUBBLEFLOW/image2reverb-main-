@@ -1,0 +1,15 @@
+./datasets/image2reverb/train_B/0_0_img.wav
+./datasets/image2reverb/train_B/0_10_img.wav
+./datasets/image2reverb/train_B/0_11_img.wav
+./datasets/image2reverb/train_B/0_12_img.wav
+./datasets/image2reverb/train_B/0_13_img.wav
+./datasets/image2reverb/train_B/0_14_img.wav
+./datasets/image2reverb/train_B/0_1_img.wav
+./datasets/image2reverb/train_B/0_2_img.wav
+./datasets/image2reverb/train_B/0_3_img.wav
+./datasets/image2reverb/train_B/0_4_img.wav
+./datasets/image2reverb/train_B/0_5_img.wav
+./datasets/image2reverb/train_B/0_6_img.wav
+./datasets/image2reverb/train_B/0_7_img.wav
+./datasets/image2reverb/train_B/0_8_img.wav
+./datasets/image2reverb/train_B/0_9_img.wav
